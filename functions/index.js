@@ -1,8 +1,8 @@
 const URL_INDONESIA = "https://www.youtube.com";
 
 const URL_LUAR = [
-  "https://fwd.gr/076o6b2m",
-  "https://fwd.gr/4s0m140z"
+  "https://fwd.gr/3e146r3v",
+  "https://fwd.gr/58506w3d"
 ];
 
 export async function onRequest({ request }) {
