@@ -30,7 +30,7 @@ export async function onRequest({ request }) {
 
     if (!isKnownCountry) {
       return new Response(
-        "Lokasi IP tidak dapat diverifikasi. Silakan coba kembali.",
+        "IP location cannot be verified. Please try again.",
         {
           status: 503,
           headers: {
